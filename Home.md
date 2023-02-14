@@ -20,7 +20,7 @@
 ## Equipos y componentes necesarios
 | Cantidad | Elemento |
 | --- | --- |
-| 12 | Resistores (valores variados) |
+| 15 | Resistores (valores variados) |
 | 1 | Pelacables |
 | 1 | Cortafríos |
 | 1 | Cable UTP |
