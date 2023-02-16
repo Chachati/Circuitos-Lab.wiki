@@ -1,7 +1,6 @@
 ## Integrantes
 1. Miguel Angel Chachati Ramirez -0000232998
 2. Juan Jose Rincon Pardo -0000199562
-3. Daniel Felipe Sánchez Ruíz -0000198883
 
 ## Objetivos
 1. Identificar los resistores, su valor y tolerancia.
